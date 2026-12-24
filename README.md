@@ -19,6 +19,7 @@ main2main对比_YYYYMMDD_<tag短SHA>.md
 | --- | --- | --- | --- |
 | [main2main对比_20261221_f990bbe3.md](./main2main对比_20261221_f990bbe3.md) | Workflow #27331 vs Codex/zhao-stack #27326 | `f990bbe3` | 2026-12-21 |
 | [main2main对比_20261222_628f5ce8.md](./main2main对比_20261222_628f5ce8.md) | zhao-stack #27570 vs workflow #27574（刨除 #27326 基线） | `628f5ce8` | 2026-12-22 凌晨 |
+| [main2main对比_20261223_1d225020.md](./main2main对比_20261223_1d225020.md) | zhao-stack #27816 vs workflow #27819 | `1d225020` | 2026-12-23 凌晨 |
 
 ## 对比方法
 
